@@ -17,19 +17,19 @@
         android:paddingBottom="24dp">
 
         <!-- Кнопка возврата (стрелка) -->
+
+        <!-- Иконка приложения -->
         <ImageButton
             android:id="@+id/btnBack"
             android:layout_width="48dp"
             android:layout_height="48dp"
-            android:layout_marginTop="20dp"
+            android:layout_marginTop="44dp"
             android:background="?attr/selectableItemBackgroundBorderless"
             android:contentDescription="Назад"
             android:src="@drawable/ic_arrow_back"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toTopOf="parent"
-             />
+            app:layout_constraintTop_toTopOf="parent" />
 
-        <!-- Иконка приложения -->
         <ImageView
             android:id="@+id/ivIcon"
             android:layout_width="96dp"

@@ -20,7 +20,7 @@ import com.google.gson.annotations.SerializedName
 import kotlin.toString
 
 class SearchActivity : AppCompatActivity() {
-    private val BASE_URL = "https://abstractly-diverting-pelican.cloudpub.ru:443/api/v1"
+    private val BASE_URL = "https://attentively-executive-terrapin.cloudpub.ru/api/v1"
 
     private lateinit var searchInput: EditText
     private lateinit var searchButton: ImageButton

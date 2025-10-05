@@ -140,7 +140,7 @@ class AppCardActivity : AppCompatActivity() {
 
         val appTitle = appToDownload.name ?: "AppName"
         val encodedTitle = URLEncoder.encode(appTitle, "UTF-8")
-        val downloadUrl = "https://abstractly-diverting-pelican.cloudpub.ru:443/api/v1/app/get_app_apk_stream?app_title=$encodedTitle"
+        val downloadUrl = "https://attentively-executive-terrapin.cloudpub.ru/api/v1/app/get_app_apk_stream?app_title=$encodedTitle"
         val fileName = "${appTitle.replace(" ", "_")}.apk"
 
         // Регистрация BroadcastReceiver для отслеживания завершения загрузки
